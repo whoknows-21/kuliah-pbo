@@ -1,0 +1,77 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Mahasiswa",
+            "request": "launch",
+            "mainClass": "Pertemuan3.soal1.Mahasiswa",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "pertemuan5.Main",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main.Main",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "Pertemuan4.model.main",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Buku",
+            "request": "launch",
+            "mainClass": "Pertemuan3.soal5.Buku",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Hitung",
+            "request": "launch",
+            "mainClass": "Pertemuan3.soal4.Hitung",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Matematika",
+            "request": "launch",
+            "mainClass": "Pertemuan3.soal3.Matematika",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Lingkaran",
+            "request": "launch",
+            "mainClass": "Pertemuan3.soal2.Lingkaran",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Mahasiswa",
+            "request": "launch",
+            "mainClass": "Mahasiswa",
+            "projectName": "TeoriPBO_41a83880"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
